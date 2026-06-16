@@ -1,5 +1,5 @@
 
-# 2. Análisis SQL de Plataforma de Libros
+# Análisis SQL de Plataforma de Libros
 
 ## Descripción
 Análisis de bases de datos relacionales de una plataforma de libros para identificar tendencias de consumo y comportamiento de usuarios.
